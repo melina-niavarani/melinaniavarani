@@ -3,10 +3,10 @@ export const SITE_URL = 'https://melinaniavarani.com'
 export const SITE_NAME = 'Melina Niavarani'
 
 export const DEFAULT_TITLE =
-  'Melina Niavarani | Frontend Developer & Digital Marketing Specialist'
+  'Melina Niavarani | Frontend Developer & Digital Marketing Manager'
 
 export const DEFAULT_DESCRIPTION =
-  'Portfolio of Melina Niavarani — frontend developer and Digital Marketing Specialist. Next.js, Vue, React, and B2B digital growth for oil, bitumen, and industrial markets.'
+  'Melina Niavarani, Digital Marketing Manager at Dejpa, frontend developer and video creator. Explore web design projects, online stores and industrial films.'
 
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.svg`
 

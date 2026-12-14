@@ -15,6 +15,9 @@
         <span class="gradient-text">{{ t('intro.role1') }}</span>
         <span class="mx-2 text-primary-400">·</span>
         <span class="gradient-text">{{ t('intro.role2') }}</span>
+        <a href="#video-portfolio" class="block w-fit mt-2 text-accent-200 hover:underline underline-offset-4">
+          {{ t('intro.role3') }}
+        </a>
       </h2>
     </div>
 

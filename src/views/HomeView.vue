@@ -1,8 +1,8 @@
 <template>
   <div class="min-h-screen">
-    <div class="mx-auto min-h-screen max-w-full px-5 py-10 font-sans md:px-10 md:py-16 lg:px-20 lg:py-0 xl:px-24">
+    <div class="mx-auto min-h-screen max-w-full px-5 py-10 md:px-10 md:py-16 lg:px-20 lg:py-0 xl:px-24">
       <section class="site-hero lg:flex lg:gap-10 lg:justify-between">
-        <header class="site-hero-header lg:sticky lg:top-0 lg:flex lg:w-[48%] lg:flex-col lg:justify-between lg:py-10 xl:py-14">
+        <header class="site-hero-header lg:sticky lg:top-0 lg:flex lg:w-[48%] lg:min-w-0 lg:flex-col lg:justify-between lg:py-10 xl:py-14">
           <div :class="['flex', locale === 'fa' ? 'justify-end' : 'justify-start', 'mb-8 lg:mb-6']">
             <LanguageSwitcher />
           </div>
@@ -18,6 +18,8 @@
       <section class="w-full py-4 lg:py-6">
         <services/>
       </section>
+
+      <VideoPortfolio />
 
       <section class="w-full py-4 lg:py-6">
         <div class="relative z-10">
@@ -51,6 +53,7 @@
   import projects from '@/components/projects/Projects.vue'
   import experience from '@/components/experience/Experiences.vue'
   import services from '@/components/services/Services.vue'
+  import VideoPortfolio from '@/components/projects/VideoPortfolio.vue'
   import ContactCTA from '@/components/contact/ContactCTA.vue'
   import Footer from '@/components/footer/Footer.vue'
 
@@ -68,6 +71,7 @@
       projects,
       experience,
       services,
+      VideoPortfolio,
       ContactCTA,
       Footer
     }

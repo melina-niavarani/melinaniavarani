@@ -55,7 +55,7 @@ const { t, tm } = useI18n()
 const emailSubject = 'Project inquiry from melinaniavarani.com'
 const emailBody = `Hi Melina,
 
-I found your portfolio website and would like to discuss a design/development project.
+I found your portfolio website and would like to discuss a project.
 
 Project type:
 Timeline:

@@ -1,9 +1,9 @@
 export default {
   meta: {
     home: {
-      title: 'Melina Niavarani | Digital Strategist & Frontend Developer',
+      title: 'Melina Niavarani | Digital Marketing Manager & Frontend Developer',
       description:
-        'Portfolio of Melina Niavarani — digital strategist, frontend developer, and builder of research-driven digital products. Specialized in Next.js, Vue, React, technical SEO, market intelligence, and B2B growth across industrial and international markets.',
+        'Melina Niavarani, Digital Marketing Manager at Dejpa, frontend developer and video creator. Explore web design projects, online stores and industrial films.',
     },
     archive: {
       title: 'Project Archive | Melina Niavarani',
@@ -30,12 +30,13 @@ export default {
   },
   intro: {
     kicker: '2026 Website Design & Development',
-    role1: 'Digital Strategist',
+    role1: 'Digital Marketing Manager',
     role2: 'Frontend Developer',
+    role3: 'AI Video Creator',
     nameFirst: 'Melina',
     nameLast: 'Niavarani',
     bio:
-      'I design and develop fast, multilingual, SEO-ready websites and digital products with {stack}; built for brands that need their online presence to create trust, leads, and measurable business growth.',
+      'I design multilingual websites and build online stores where owners can update products and manage inventory themselves. I also manage digital marketing at Dejpa and produce videos about industrial products and services.',
     stack: 'Next.js, Vue, and React',
     seo: 'technical SEO, content strategy, and market intelligence',
     industry: 'industrial and international B2B markets',
@@ -61,7 +62,7 @@ export default {
   about: {
     ariaLabel: 'About me',
     title: 'About',
-    p1: "Hi, I'm Melina — a Digital Strategist, Frontend Developer, and builder of research-driven digital products.",
+    p1: "I'm Melina Niavarani, Digital Marketing Manager at Dejpa. I also design and build websites and produce industrial videos.",
     p2: 'My work sits at the intersection of technology, market intelligence, and business growth. I develop multilingual web platforms with Next.js, Vue, and React, while helping B2B organizations improve visibility, generate opportunities, and make better decisions through technical SEO, content strategy, and market research.',
     p3: 'Alongside client and corporate projects, I am building AurexInsight — an independent platform focused on trade intelligence, supplier validation, market analysis, and opportunity discovery across industrial and international B2B markets.',
     signals: [
@@ -70,7 +71,10 @@ export default {
       { value: 'CMS', label: 'Manageable delivery for content, sales, and operations teams' },
     ],
     toolsTitle: 'Here are a few technologies & tools I use regularly:',
+    video: 'I create visual content for industrial brands. I combine footage with AI-generated visuals and edit in DaVinci Resolve to explain how equipment works or show a service in action.',
     tools: [
+      'DaVinci Resolve',
+      'AI image and video generation',
       'Next.js / React',
       'Vue 3 / Vite',
       'TypeScript / Tailwind CSS',
@@ -80,6 +84,17 @@ export default {
       'Market Intelligence / B2B Research',
       'Trade Intelligence / Opportunity Discovery',
     ],
+  },
+  videos: {
+    title: 'Video Portfolio',
+    eyebrow: 'Industrial film & visual storytelling',
+    all: 'All videos on Google Drive',
+    open: 'Open on Google Drive',
+    role: 'My role',
+    credit: 'I produced the entire film independently, from concept to final edit.',
+    'inside-the-process': { title: 'Inside the Process', format: 'Industrial film' },
+    bitumen: { title: 'Bitumen', format: 'Technical explainer' },
+    'cargo-miniature': { title: 'Cargo in Miniature', format: 'Visual short' },
   },
   services: {
     ariaLabel: 'Design and development services',
@@ -111,6 +126,12 @@ export default {
         description:
           'Page structure, metadata, schema, multilingual routes, and performance-minded frontend foundations for stronger search visibility.',
         tags: ['Technical SEO', 'Schema', 'i18n', 'Performance'],
+      },
+      {
+        title: 'Visual content and AI video production',
+        description: 'I produce short films for product launches, industrial services and technical training. For details that are hard to film, I use AI-generated illustrations alongside live footage.',
+        tags: ['DaVinci Resolve', 'AI Video', 'Video Editing', 'B2B'],
+        link: '#video-portfolio',
       },
     ],
     process: [
@@ -190,11 +211,11 @@ export default {
       {
         period: '2024 — Present',
         category: 'Full-time',
-        role: 'SEO & Digital Marketing Specialist',
+        role: 'Digital Marketing Manager',
         company: 'Dejpa',
         url: 'https://dejpa.com',
         description:
-          "Led SEO strategy and digital marketing for Dejpa's main website in the oil and bitumen industry. Implemented keyword strategy, content optimization, and technical SEO for local and international markets.",
+          "I manage digital marketing at Dejpa. My work includes content planning, keyword research and technical SEO for domestic and international markets.",
         tags: ['SEO', 'Digital Marketing', 'Content Strategy', 'Technical SEO', 'B2B Growth'],
       },
       {
@@ -282,13 +303,12 @@ export default {
   contact: {
     ariaLabel: 'Start a project',
     eyebrow: 'Have a project in mind?',
-    title: "Let's build a website that looks sharp and works for the business.",
-    description:
-      'For corporate websites, frontend development, online stores, multilingual platforms, or technical SEO, we can start with a short conversation.',
+    title: 'What are you working on?',
+    description: 'For web design, development, technical SEO or video production, tell me about your audience, goals and timeline.',
     primary: 'Message me on LinkedIn',
     secondary: 'Email me',
     note: 'Available in English and Persian for remote and project-based collaboration.',
-    tags: ['Corporate websites', 'Online stores', 'Frontend', 'Technical SEO'],
+    tags: ['Corporate websites', 'Online stores', 'Frontend', 'Technical SEO', 'Video production'],
   },
   archive: {
     skip: 'Skip to Content',

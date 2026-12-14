@@ -18,6 +18,7 @@
           v-for="(item, index) in serviceItems"
           :key="item.title"
           class="service-card"
+          :class="{ 'md:col-span-2 xl:col-span-4': item.link }"
           :style="{ animationDelay: `${0.08 + index * 0.08}s` }"
         >
           <div class="mb-6 flex h-11 w-11 items-center justify-center rounded-lg border border-primary-300/30 bg-primary-300/10 text-sm font-black text-primary-200">
@@ -29,6 +30,7 @@
           <p class="mt-4 text-sm leading-7 text-neutral-300">
             {{ item.description }}
           </p>
+          <a v-if="item.link" :href="item.link" class="mt-4 inline-block font-semibold text-primary-200 underline underline-offset-4">{{ t('videos.title') }}</a>
           <div class="mt-6 flex flex-wrap gap-2">
             <span
               v-for="tag in item.tags"

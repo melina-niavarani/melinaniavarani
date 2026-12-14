@@ -19,6 +19,8 @@
         <p class="text-lg md:text-xl leading-relaxed text-neutral-200 animate-slide-up" style="animation-delay: 0.3s;">{{ t('about.p3') }}</p>
       </div>
 
+      <p v-if="te('about.video')" class="text-lg leading-8 text-neutral-200">{{ t('about.video') }}</p>
+
       <div class="grid gap-3 sm:grid-cols-3">
         <div
           v-for="signal in tm('about.signals')"
@@ -50,5 +52,5 @@
 <script setup>
 import { useI18n } from 'vue-i18n'
 
-const { t, tm } = useI18n()
+const { t, tm, te } = useI18n()
 </script>
