@@ -29,6 +29,7 @@ const films = [
       <a href="https://drive.google.com/drive/folders/1zoVYj1FvACAvrVm3MbBa9udty0HIxpBi?usp=drive_link"
         target="_blank" rel="noreferrer" class="section-link-button">{{ t('videos.all') }}</a>
     </div>
+    <p class="mb-6 text-neutral-300">{{ t('videos.credit') }}</p>
     <article v-for="(film, index) in films" :id="film.id" :key="film.id"
       class="scroll-mt-6 grid items-center gap-5 border-t border-white/15 py-8 lg:grid-cols-[2fr_3fr] lg:gap-10 target:border-accent-200">
       <div>
@@ -38,10 +39,7 @@ const films = [
         <h3 class="mt-2 text-2xl font-bold">
           <a :href="'#' + film.id" class="hover:underline underline-offset-4">{{ t(`videos.${film.id}.title`) }}</a>
         </h3>
-        <p v-if="locale !== 'fa'" class="mt-4 text-sm leading-6 text-neutral-200">
-          <strong class="block text-accent-200">{{ t('videos.role') }}</strong>
-          {{ t('videos.credit') }}
-        </p>
+        <p class="mt-4 text-sm leading-6 text-neutral-200">{{ t(`videos.${film.id}.description`) }}</p>
         <a :href="drive + film.driveId + '/view'" target="_blank" rel="noreferrer" class="mt-5 inline-block text-primary-200 underline underline-offset-4">
           {{ t('videos.open') }}<span class="sr-only"> {{ t(`videos.${film.id}.title`) }}</span>
         </a>

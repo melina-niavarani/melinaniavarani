@@ -6,7 +6,7 @@ export const DEFAULT_TITLE =
   'Melina Niavarani | Frontend Developer & Digital Marketing Manager'
 
 export const DEFAULT_DESCRIPTION =
-  'Melina Niavarani, Digital Marketing Manager at Dejpa, frontend developer and video creator. Explore web design projects, online stores and industrial films.'
+  'Melina Niavarani’s portfolio in digital marketing, content strategy, web development and video editing, informed by her MBA studies.'
 
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.svg`
 

@@ -16,6 +16,7 @@
       </section>
 
       <section class="w-full py-4 lg:py-6">
+        <projects/>
         <services/>
       </section>
 
@@ -27,9 +28,19 @@
         </div>
       </section>
 
-      <section class="w-full py-8 lg:py-12">
-        <div class="relative z-10">
-          <projects/>
+      <section class="mx-auto max-w-7xl py-10 md:px-12 lg:px-24">
+        <div class="tools-panel animate-slide-up" style="animation-delay: 0.4s;">
+          <h2 class="mb-6 text-3xl font-bold text-neutral-50">{{ t('skills.title') }}</h2>
+          <ul class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <li
+              v-for="(tool, index) in tm('skills.items')"
+              :key="index"
+              class="flex items-center text-base text-neutral-300 hover:text-primary-300 transition-all duration-200 group hover:translate-x-1"
+            >
+              <span class="w-2.5 h-2.5 bg-gradient-to-r from-primary-400 to-accent-400 rounded-full ms-3 me-3 flex-shrink-0 group-hover:scale-125 transition-transform"></span>
+              <bdi>{{ tool }}</bdi>
+            </li>
+          </ul>
         </div>
       </section>
 
@@ -59,8 +70,8 @@
 
   export default {
     setup() {
-      const { locale } = useI18n()
-      return { locale }
+      const { locale, t, tm } = useI18n()
+      return { locale, t, tm }
     },
     components: {
       introduction,
